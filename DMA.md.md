@@ -90,4 +90,3 @@ C -->|Transfer Complete| D[CPU Notification]
 
 ## 📖 **Explore More**
 - **[Interrupts](Interrupts.md)**
-- **[I/O Management](IO_Management.md)**
