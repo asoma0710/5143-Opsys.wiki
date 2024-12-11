@@ -43,7 +43,7 @@
   - **[▪ LRU](LRU.md)**
   - **[▪ Optimal](Optimal.md)**
 
-## <span style="font-size: 2.25em;"><img src="https://img.icons8.com/color/48/000000/hard-disk.png" height="30"/> Input/Output Management</span>
+## <span style="font-size: 2.25em;"><img src="https://img.icons8.com/color/48/000000/server.png" height="30"/> Input/Output Management</span>
 - **[🔹 Device Drivers](Device-Drivers.md)**
 - **[🔹 Interrupts](Interrupts.md)**
 - **[🔹 DMA (Direct Memory Access)](DMA.md)**
