@@ -1,99 +1,107 @@
-# <img src="https://img.icons8.com/color/48/000000/task-planning.png" height="30"/> **CPU Scheduling**
+# <img src="https://img.icons8.com/color/48/000000/schedule.png" height="30"/> **Scheduling Algorithms**
 
-**CPU Scheduling** is a fundamental aspect of operating systems that determines which process gets to use the CPU and for how long. Efficient scheduling optimizes system performance and ensures fair resource allocation among processes.
-
----
-
-## 🔄 **What is CPU Scheduling?**
-
-- **Definition**: The process of determining which process in the ready queue should be allocated the CPU.
-- **Purpose**: 
-  - Maximizes CPU utilization.
-  - Minimizes response time and waiting time.
-  - Provides fairness among processes.
+Scheduling algorithms are the techniques used by the operating system to allocate the CPU to various processes in a system. Different algorithms are designed to achieve different objectives, such as minimizing waiting time or ensuring fairness.
 
 ---
 
-## 📋 **Scheduling Objectives**
-
-1. **Maximize Throughput**:
-   - Increase the number of processes completed per unit of time.
-
-2. **Minimize Waiting Time**:
-   - Reduce the time a process spends in the ready queue.
-
-3. **Minimize Turnaround Time**:
-   - Lower the total time taken for a process to execute and exit.
-
-4. **Fairness**:
-   - Ensure all processes get a chance to execute.
-
----
-
-## 🛠 **Types of Scheduling Algorithms**
+## 🔄 **Types of Scheduling Algorithms**
 
 ### 1. **First-Come, First-Served (FCFS)**
-   - Processes are executed in the order they arrive.
-   - **Advantages**: Simple and easy to implement.
-   - **Disadvantages**: Can cause the "convoy effect," where longer processes delay shorter ones.
+- **Description**: Executes processes in the order they arrive.
+- **Use Case**: Simple systems without stringent time constraints.
+- **Advantages**:
+  - Easy to implement.
+  - Intuitive.
+- **Drawbacks**:
+  - Can cause the **convoy effect**, where long processes delay shorter ones.
 
-### 2. **Shortest Job Next (SJN)**
-   - Executes the process with the shortest burst time first.
-   - **Advantages**: Reduces average waiting time.
-   - **Disadvantages**: Requires knowledge of burst time beforehand.
-
-### 3. **Priority Scheduling**
-   - Executes processes based on priority.
-   - **Advantages**: Ensures important tasks are handled first.
-   - **Disadvantages**: Can lead to **starvation** of lower-priority processes.
-
-### 4. **Round Robin (RR)**
-   - Each process gets a fixed time slice (quantum).
-   - **Advantages**: Fair and provides quick response time.
-   - **Disadvantages**: Frequent context switching can cause overhead.
-
-### 5. **Multi-Level Queue Scheduling**
-   - Segregates processes into multiple queues based on priority or type.
-   - **Advantages**: Specializes scheduling for different process categories.
-   - **Disadvantages**: Requires careful queue management.
-
-### 6. **Multi-Level Feedback Queue Scheduling (MLFQ)**
-   - Allows processes to move between queues based on their behavior.
-   - **Advantages**: Dynamic and adapts to process needs.
-   - **Disadvantages**: Complex to implement.
+![FCFS Example](https://img.icons8.com/external-flat-juicy-fish/60/null/external-schedule-time-management-flat-flat-juicy-fish.png)
 
 ---
 
+### 2. **Shortest Job Next (SJN)**
+- **Description**: Executes the process with the shortest burst time first.
+- **Use Case**: Systems where burst time is predictable.
+- **Advantages**:
+  - Minimizes average waiting time.
+- **Drawbacks**:
+  - Can lead to **starvation** of long processes.
+  - Requires prior knowledge of burst time.
+
+![SJN Example](https://img.icons8.com/external-flat-juicy-fish/60/null/external-timer-time-management-flat-flat-juicy-fish.png)
+
+---
+
+### 3. **Priority Scheduling**
+- **Description**: Executes processes based on priority.
+- **Use Case**: Systems requiring prioritization, like real-time systems.
+- **Advantages**:
+  - Critical processes are handled first.
+- **Drawbacks**:
+  - Can cause **starvation** of low-priority processes.
+- **Solution**: Implement aging to increase the priority of waiting processes.
+
+![Priority Scheduling](https://img.icons8.com/external-flaticons-lineal-color-flat-icons/60/null/external-priority-project-management-flaticons-lineal-color-flat-icons.png)
+
+---
+
+### 4. **Round Robin (RR)**
+- **Description**: Each process gets a fixed time slice (quantum).
+- **Use Case**: Time-sharing systems.
+- **Advantages**:
+  - Fair.
+  - Ensures all processes get CPU time.
+- **Drawbacks**:
+  - Overhead due to frequent context switching.
+
+![Round Robin Example](https://img.icons8.com/external-flat-juicy-fish/60/null/external-time-management-time-management-flat-flat-juicy-fish.png)
+
+---
+
+### 5. **Multi-Level Queue Scheduling**
+- **Description**: Divides processes into multiple queues based on priority or type.
+- **Use Case**: Systems with different process categories, such as real-time and batch jobs.
+- **Advantages**:
+  - Specialized scheduling for different queues.
+- **Drawbacks**:
+  - Rigidity, as processes cannot move between queues.
+
+![Multi-Level Queue](https://img.icons8.com/external-flat-juicy-fish/60/null/external-multiple-files-time-management-flat-flat-juicy-fish.png)
+
+---
+
+### 6. **Multi-Level Feedback Queue (MLFQ)**
+- **Description**: Allows processes to move between queues based on their behavior.
+- **Use Case**: General-purpose systems requiring dynamic scheduling.
+- **Advantages**:
+  - Adaptive and flexible.
+- **Drawbacks**:
+  - Complex to implement.
+
+![MLFQ Example](https://img.icons8.com/external-flat-juicy-fish/60/null/external-feedback-project-management-flat-flat-juicy-fish.png)
+
+---
 
 ## 📊 **Comparison of Algorithms**
 
-| **Algorithm**      | **Best Use Case**           | **Drawbacks**                 |
-|--------------------|----------------------------|------------------------------|
-| **FCFS**           | Batch Systems              | Convoy Effect                |
-| **SJN**            | Known Burst Times          | Starvation of Longer Jobs    |
-| **Priority**       | Critical Tasks             | Starvation of Low Priorities |
-| **Round Robin**    | Time-Sharing Systems       | Overhead of Context Switching |
-| **MLFQ**           | General-Purpose Systems    | Complexity of Implementation |
+| **Algorithm**      | **Best Use Case**           | **Advantages**                 | **Drawbacks**                  |
+|--------------------|----------------------------|-------------------------------|--------------------------------|
+| **FCFS**           | Batch Systems              | Easy to implement             | Convoy Effect                  |
+| **SJN**            | Predictable Burst Times    | Low Average Waiting Time      | Starvation of Longer Jobs      |
+| **Priority**       | Real-Time Systems          | Handles Critical Tasks First  | Starvation of Low Priorities   |
+| **Round Robin**    | Time-Sharing Systems       | Fair Time Allocation          | High Context Switching Overhead|
+| **MLFQ**           | General-Purpose Systems    | Dynamic and Flexible          | Complex Implementation         |
 
 ---
 
-## 🔄 **Key Metrics in Scheduling**
+## 🔄 **Metrics for Evaluation**
 
-1. **CPU Utilization**:
-   - Percentage of time the CPU is actively working.
-
-2. **Throughput**:
-   - Number of processes completed per unit time.
-
-3. **Waiting Time**:
-   - Total time a process spends in the ready queue.
-
-4. **Turnaround Time**:
-   - Total time taken for a process to execute and exit.
-
-5. **Response Time**:
-   - Time from process submission to the first response.
+1. **CPU Utilization**: Percentage of time the CPU is actively working.
+2. **Throughput**: Number of processes completed per unit time.
+3. **Turnaround Time**: Total time taken for a process to execute and exit.
+4. **Waiting Time**: Time spent waiting in the ready queue.
+5. **Response Time**: Time from process submission to first response.
 
 ---
 
-Continue to learn about **[Scheduling Algorithms](Scheduling-Algorithms.md)** to dive deeper into specific methods and their implementations!
+Continue to explore **[Synchronization and Concurrency](Synchronization-and-Concurrency.md)** to learn about managing simultaneous processes effectively!
