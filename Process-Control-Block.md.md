@@ -1,3 +1,4 @@
+
 # <img src="https://img.icons8.com/color/48/000000/system-task.png" height="30"/> **Process Control Block (PCB)**
 
 The **Process Control Block (PCB)** is a critical data structure used by operating systems to manage and track processes. It stores all essential information about a process, enabling efficient scheduling and execution.
