@@ -1,4 +1,4 @@
-# <img src="https://img.icons8.com/color/48/000000/sitemap.png" height="30"/> **Operating System Types**
+# **Operating System Types**
 
 Operating systems come in various types, each designed to meet the specific requirements of different environments. This section explores the main types of operating systems and their key characteristics.
 
