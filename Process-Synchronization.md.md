@@ -127,4 +127,3 @@ graph TD;
 
 ---
 
-Continue to learn about **[Deadlock](Deadlock.md)** to understand how operating systems handle resource contention and potential system hangs!
