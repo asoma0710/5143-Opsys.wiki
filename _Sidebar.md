@@ -1,4 +1,4 @@
-# <span style="font-size: 3em;"><img src="https://img.icons8.com/color/48/000000/operating-system.png" height="20"/> Operating Systems Wiki</span>
+#  Operating Systems Wiki</span>
 
 ## <span style="font-size: 2.25em;"><img src="https://img.icons8.com/color/48/000000/book-shelf.png" height="20"/> Basics</span>
 - **[🔹 Introduction](Introduction.md)**
