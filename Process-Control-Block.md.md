@@ -46,14 +46,14 @@ The **Process Control Block (PCB)** is a critical data structure used by operati
 
 ```mermaid
 graph TD
-A[Process Control Block] --> B[Process ID (PID)]
-A --> C[Process State]
-A --> D[Program Counter]
-A --> E[CPU Registers]
-A --> F[Memory Information]
-A --> G[Scheduling Info]
-A --> H[I/O Info]
-A --> I[Accounting Info]
+    A[Process Control Block] -->|Stores| B[Process ID (PID)]
+    A --> C[Process State]
+    A --> D[Program Counter]
+    A --> E[CPU Registers]
+    A --> F[Memory Information]
+    A --> G[Scheduling Info]
+    A --> H[I/O Info]
+    A --> I[Accounting Info]
 ```
 
 ---
