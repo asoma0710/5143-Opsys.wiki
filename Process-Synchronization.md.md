@@ -44,27 +44,6 @@
 
 ---
 
-## 🎥 **Visualizing Synchronization**
-
-### Critical Section Problem
-```mermaid
-graph TD
-    A[Process 1] -->|Enters| B[Critical Section]
-    B -->|Exits| C[Process 2]
-    C -->|Enters| B
-```
-
-### Example of a Race Condition
-```mermaid
-graph TD
-    A[Process A] -->|Reads| B[Shared Variable]
-    A -->|Writes| B
-    C[Process B] -->|Reads| B[Shared Variable]
-    C -->|Writes| B
-```
-
----
-
 ## 🛑 **Critical Section Problem**
 
 ### Requirements for a Solution:
@@ -77,6 +56,27 @@ graph TD
 
 3. **Bounded Waiting**
    - Limits the waiting time for processes to enter the critical section.
+
+---
+
+## 🎥 **Visualizing Synchronization**
+
+### Critical Section Problem
+```mermaid
+graph TD;
+    A[Process 1] -->|Enters| B[Critical Section];
+    B -->|Exits| C[Process 2];
+    C -->|Enters| B;
+```
+
+### Example of a Race Condition
+```mermaid
+graph TD;
+    A[Process A] -->|Reads| B[Shared Variable];
+    A -->|Writes| B;
+    C[Process B] -->|Reads| B[Shared Variable];
+    C -->|Writes| B;
+```
 
 ---
 
@@ -127,4 +127,4 @@ graph TD
 
 ---
 
-Continue to learn about **[Deadlock](Deadlock.md)** to understand how operating systems handle resource contention and potential system hangs.
+Continue to learn about **[Deadlock](Deadlock.md)** to understand how operating systems handle resource contention and potential system hangs!
