@@ -1,4 +1,4 @@
-# ![OS Logo](https://img.icons8.com/external-flat-juicy-fish/64/000000/external-operating-system-computer-programming-flat-flat-juicy-fish.png) **🌟 Operating Systems Wiki**
+# ![OS Logo](https://img.icons8.com/color/48/000000/operating-system.png) **🌟 Operating Systems Wiki**
 
 ## ![Basics Icon](https://img.icons8.com/color/48/000000/book-shelf.png) **Basics**
 - **[🔹 Introduction](Introduction.md)**
