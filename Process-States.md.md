@@ -1,4 +1,4 @@
-# <img src="https://img.icons8.com/color/48/000000/state-transition.png" height="30"/> **Process States**
+# **Process States**
 
 A process goes through various states during its lifecycle. These states help the operating system manage process scheduling, execution, and resource allocation efficiently.
 
