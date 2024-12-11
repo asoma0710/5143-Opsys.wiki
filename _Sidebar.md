@@ -18,11 +18,7 @@
 ## <span style="font-size: 2.25em;"><img src="https://img.icons8.com/color/48/000000/task.png" height="20"/> Scheduling</span>
 - **[🔹 CPU Scheduling](CPU-Scheduling.md)**
 - **[🔹 Scheduling Algorithms](Scheduling-Algorithms.md)**
-  - **[▪ First-Come, First-Served (FCFS)](FCFS.md)**
-  - **[▪ Shortest Job Next (SJN)](SJN.md)**
-  - **[▪ Round Robin (RR)](RR.md)**
-  - **[▪ Priority Scheduling](Priority-Scheduling.md)**
-  - **[▪ Multi-Level Feedback Queue (MLFQ)](MLFQ.md)**
+
 
 ## <span style="font-size: 2.25em;"><img src="https://img.icons8.com/color/48/000000/synchronize.png" height="20"/> Synchronization and Concurrency</span>
 - **[🔹 Critical Section](Critical-Section.md)**
