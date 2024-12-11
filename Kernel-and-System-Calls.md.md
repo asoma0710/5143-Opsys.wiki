@@ -1,4 +1,4 @@
-# <img src="https://img.icons8.com/color/48/000000/kernel.png" height="30"/> **Kernel and System Calls**
+# **Kernel and System Calls**
 
 The **Kernel** is the core component of an operating system, responsible for managing hardware resources and enabling communication between hardware and software. Together with **System Calls**, the kernel provides essential services that applications rely on to function properly.
 
