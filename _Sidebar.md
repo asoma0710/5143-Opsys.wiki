@@ -49,10 +49,6 @@
 - **[🔹 DMA (Direct Memory Access)](DMA.md)**
 - **[🔹 Spooling](Spooling.md)**
 
-## <span style="font-size: 2.25em;"><img src="https://img.icons8.com/color/48/000000/security-checked.png" height="20"/> Security and Protection</span>
-- **[🔹 Authentication and Authorization](Authentication-and-Authorization.md)**
-- **[🔹 Access Control Mechanisms](Access-Control-Mechanisms.md)**
-- **[🔹 Common Threats](Common-Threats.md)**
 
 ## <span style="font-size: 2.25em;"><img src="https://img.icons8.com/color/48/000000/artificial-intelligence.png" height="20"/> Advanced Topics</span>
 - **[🔹 Virtualization](Virtualization.md)**
