@@ -1,13 +1,13 @@
-# <img src="https://img.icons8.com/color/48/000000/operating-system.png" width="30"/> **🌟 Operating Systems Wiki**
+# <img src="https://img.icons8.com/color/48/000000/operating-system.png" height="20"/> **🌟 Operating Systems Wiki**
 
-## <img src="https://img.icons8.com/color/48/000000/book-shelf.png" width="30"/> **Basics**
+## <img src="https://img.icons8.com/color/48/000000/book-shelf.png" height="20"/> **Basics**
 - **[🔹 Introduction](Introduction.md)**
 - **[🔹 Kernel and System Calls](Kernel-and-System-Calls.md)**
 - **[🔹 User Mode vs Kernel Mode](User-Mode-vs-Kernel-Mode.md)**
 - **[🔹 Bootstrapping Process](Bootstrapping-Process.md)**
 - **[🔹 Operating System Types](Operating-System-Types.md)**
 
-## <img src="https://img.icons8.com/color/48/000000/flow-chart.png" width="30"/> **Process Management**
+## <img src="https://img.icons8.com/color/48/000000/flow-chart.png" height="20"/> **Process Management**
 - **[🔹 Processes and Threads](Processes-and-Threads.md)**
 - **[🔹 Process States](Process-States.md)**
 - **[🔹 Process Control Block (PCB)](Process-Control-Block.md)**
@@ -15,7 +15,7 @@
 - **[🔹 Process Synchronization](Process-Synchronization.md)**
 - **[🔹 Inter-Process Communication (IPC)](Inter-Process-Communication.md)**
 
-## <img src="https://img.icons8.com/color/48/000000/task.png" width="30"/> **Scheduling**
+## <img src="https://img.icons8.com/color/48/000000/task.png" height="20"/> **Scheduling**
 - **[🔹 CPU Scheduling](CPU-Scheduling.md)**
 - **[🔹 Scheduling Algorithms](Scheduling-Algorithms.md)**
   - **[▪ First-Come, First-Served (FCFS)](FCFS.md)**
@@ -24,7 +24,7 @@
   - **[▪ Priority Scheduling](Priority-Scheduling.md)**
   - **[▪ Multi-Level Feedback Queue (MLFQ)](MLFQ.md)**
 
-## <img src="https://img.icons8.com/color/48/000000/synchronize.png" width="30"/> **Synchronization and Concurrency**
+## <img src="https://img.icons8.com/color/48/000000/synchronize.png" height="20"/> **Synchronization and Concurrency**
 - **[🔹 Critical Section](Critical-Section.md)**
 - **[🔹 Semaphores and Mutexes](Semaphores-and-Mutexes.md)**
 - **[🔹 Deadlock](Deadlock.md)**
@@ -33,7 +33,7 @@
   - **[▪ Producer-Consumer Problem](Producer-Consumer-Problem.md)**
   - **[▪ Dining Philosophers Problem](Dining-Philosophers-Problem.md)**
 
-## <img src="https://img.icons8.com/color/48/000000/memory-slot.png" width="30"/> **Memory Management**
+## <img src="https://img.icons8.com/color/48/000000/memory-slot.png" height="20"/> **Memory Management**
 - **[🔹 Logical vs Physical Address](Logical-vs-Physical-Address.md)**
 - **[🔹 Memory Allocation](Memory-Allocation.md)**
   - **[▪ Paging](Paging.md)**
@@ -43,30 +43,30 @@
   - **[▪ LRU](LRU.md)**
   - **[▪ Optimal](Optimal.md)**
 
-## <img src="https://img.icons8.com/color/48/000000/folder-invoices.png" width="30"/> **File Systems**
+## <img src="https://img.icons8.com/color/48/000000/folder-invoices.png" height="20"/> **File Systems**
 - **[🔹 File Structure and Operations](File-Structure-and-Operations.md)**
 - **[🔹 Directory Structures](Directory-Structures.md)**
 - **[🔹 File Allocation Methods](File-Allocation-Methods.md)**
 - **[🔹 Disk Scheduling Algorithms](Disk-Scheduling-Algorithms.md)**
 
-## <img src="https://img.icons8.com/external-outline-stroke-focolare/48/000000/external-io-network-outline-outline-stroke-focolare.png" width="30"/> **Input/Output Management**
+## <img src="https://img.icons8.com/external-outline-stroke-focolare/48/000000/external-io-network-outline-outline-stroke-focolare.png" height="20"/> **Input/Output Management**
 - **[🔹 Device Drivers](Device-Drivers.md)**
 - **[🔹 Interrupts](Interrupts.md)**
 - **[🔹 DMA (Direct Memory Access)](DMA.md)**
 - **[🔹 Spooling](Spooling.md)**
 
-## <img src="https://img.icons8.com/color/48/000000/security-checked.png" width="30"/> **Security and Protection**
+## <img src="https://img.icons8.com/color/48/000000/security-checked.png" height="20"/> **Security and Protection**
 - **[🔹 Authentication and Authorization](Authentication-and-Authorization.md)**
 - **[🔹 Access Control Mechanisms](Access-Control-Mechanisms.md)**
 - **[🔹 Common Threats](Common-Threats.md)**
 
-## <img src="https://img.icons8.com/color/48/000000/artificial-intelligence.png" width="30"/> **Advanced Topics**
+## <img src="https://img.icons8.com/color/48/000000/artificial-intelligence.png" height="20"/> **Advanced Topics**
 - **[🔹 Virtualization](Virtualization.md)**
 - **[🔹 Distributed Systems](Distributed-Systems.md)**
 - **[🔹 Real-Time Systems](Real-Time-Systems.md)**
 - **[🔹 Cloud Computing](Cloud-Computing.md)**
 
-## <img src="https://img.icons8.com/color/48/000000/toolbox.png" width="30"/> **Tools and Debugging**
+## <img src="https://img.icons8.com/color/48/000000/toolbox.png" height="20"/> **Tools and Debugging**
 - **[🔹 System Calls](System-Calls.md)**
 - **[🔹 Kernel Types](Kernel-Types.md)**
 - **[🔹 Debugging Tools](Debugging-Tools.md)**
