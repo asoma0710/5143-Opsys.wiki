@@ -55,10 +55,6 @@
 - [DMA (Direct Memory Access)](DMA.md)
 - [Spooling](Spooling.md)
 
-## Security and Protection
-- [Authentication and Authorization](Authentication-and-Authorization.md)
-- [Access Control Mechanisms](Access-Control-Mechanisms.md)
-- [Common Threats](Common-Threats.md)
 
 ## Advanced Topics
 - [Virtualization](Virtualization.md)
