@@ -1,13 +1,13 @@
-# **🌟 Operating Systems Wiki**
+# ![OS Logo](https://example.com/path-to-image.png) **🌟 Operating Systems Wiki**
 
-## **📂 Basics**
+## ![Folder Icon](https://example.com/path-to-image.png) **📂 Basics**
 - **[🔹 Introduction](Introduction.md)**
 - **[🔹 Kernel and System Calls](Kernel-and-System-Calls.md)**
 - **[🔹 User Mode vs Kernel Mode](User-Mode-vs-Kernel-Mode.md)**
 - **[🔹 Bootstrapping Process](Bootstrapping-Process.md)**
 - **[🔹 Operating System Types](Operating-System-Types.md)**
 
-## **📂 Process Management**
+## ![Folder Icon](https://example.com/path-to-image.png) **📂 Process Management**
 - **[🔹 Processes and Threads](Processes-and-Threads.md)**
 - **[🔹 Process States](Process-States.md)**
 - **[🔹 Process Control Block (PCB)](Process-Control-Block.md)**
@@ -15,7 +15,7 @@
 - **[🔹 Process Synchronization](Process-Synchronization.md)**
 - **[🔹 Inter-Process Communication (IPC)](Inter-Process-Communication.md)**
 
-## **📂 Scheduling**
+## ![Folder Icon](https://example.com/path-to-image.png) **📂 Scheduling**
 - **[🔹 CPU Scheduling](CPU-Scheduling.md)**
 - **[🔹 Scheduling Algorithms](Scheduling-Algorithms.md)**
   - **[▪ First-Come, First-Served (FCFS)](FCFS.md)**
@@ -24,7 +24,7 @@
   - **[▪ Priority Scheduling](Priority-Scheduling.md)**
   - **[▪ Multi-Level Feedback Queue (MLFQ)](MLFQ.md)**
 
-## **📂 Synchronization and Concurrency**
+## ![Folder Icon](https://example.com/path-to-image.png) **📂 Synchronization and Concurrency**
 - **[🔹 Critical Section](Critical-Section.md)**
 - **[🔹 Semaphores and Mutexes](Semaphores-and-Mutexes.md)**
 - **[🔹 Deadlock](Deadlock.md)**
@@ -33,7 +33,7 @@
   - **[▪ Producer-Consumer Problem](Producer-Consumer-Problem.md)**
   - **[▪ Dining Philosophers Problem](Dining-Philosophers-Problem.md)**
 
-## **📂 Memory Management**
+## ![Folder Icon](https://example.com/path-to-image.png) **📂 Memory Management**
 - **[🔹 Logical vs Physical Address](Logical-vs-Physical-Address.md)**
 - **[🔹 Memory Allocation](Memory-Allocation.md)**
   - **[▪ Paging](Paging.md)**
@@ -43,30 +43,30 @@
   - **[▪ LRU](LRU.md)**
   - **[▪ Optimal](Optimal.md)**
 
-## **📂 File Systems**
+## ![Folder Icon](https://example.com/path-to-image.png) **📂 File Systems**
 - **[🔹 File Structure and Operations](File-Structure-and-Operations.md)**
 - **[🔹 Directory Structures](Directory-Structures.md)**
 - **[🔹 File Allocation Methods](File-Allocation-Methods.md)**
 - **[🔹 Disk Scheduling Algorithms](Disk-Scheduling-Algorithms.md)**
 
-## **📂 Input/Output Management**
+## ![Folder Icon](https://example.com/path-to-image.png) **📂 Input/Output Management**
 - **[🔹 Device Drivers](Device-Drivers.md)**
 - **[🔹 Interrupts](Interrupts.md)**
 - **[🔹 DMA (Direct Memory Access)](DMA.md)**
 - **[🔹 Spooling](Spooling.md)**
 
-## **📂 Security and Protection**
+## ![Folder Icon](https://example.com/path-to-image.png) **📂 Security and Protection**
 - **[🔹 Authentication and Authorization](Authentication-and-Authorization.md)**
 - **[🔹 Access Control Mechanisms](Access-Control-Mechanisms.md)**
 - **[🔹 Common Threats](Common-Threats.md)**
 
-## **📂 Advanced Topics**
+## ![Folder Icon](https://example.com/path-to-image.png) **📂 Advanced Topics**
 - **[🔹 Virtualization](Virtualization.md)**
 - **[🔹 Distributed Systems](Distributed-Systems.md)**
 - **[🔹 Real-Time Systems](Real-Time-Systems.md)**
 - **[🔹 Cloud Computing](Cloud-Computing.md)**
 
-## **📂 Tools and Debugging**
+## ![Folder Icon](https://example.com/path-to-image.png) **📂 Tools and Debugging**
 - **[🔹 System Calls](System-Calls.md)**
 - **[🔹 Kernel Types](Kernel-Types.md)**
 - **[🔹 Debugging Tools](Debugging-Tools.md)**
