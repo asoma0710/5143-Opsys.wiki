@@ -43,13 +43,7 @@
   - **[▪ LRU](LRU.md)**
   - **[▪ Optimal](Optimal.md)**
 
-## <span style="font-size: 2.25em;"><img src="https://img.icons8.com/color/48/000000/folder-invoices.png" height="30"/> File Systems</span>
-- **[🔹 File Structure and Operations](File-Structure-and-Operations.md)**
-- **[🔹 Directory Structures](Directory-Structures.md)**
-- **[🔹 File Allocation Methods](File-Allocation-Methods.md)**
-- **[🔹 Disk Scheduling Algorithms](Disk-Scheduling-Algorithms.md)**
-
-## <span style="font-size: 2.25em;"><img src="https://img.icons8.com/external-outline-stroke-focolare/48/000000/external-io-network-outline-outline-stroke-focolare.png" height="30"/> Input/Output Management</span>
+## <span style="font-size: 2.25em;"><img src="https://img.icons8.com/color/48/000000/hard-disk.png" height="30"/> Input/Output Management</span>
 - **[🔹 Device Drivers](Device-Drivers.md)**
 - **[🔹 Interrupts](Interrupts.md)**
 - **[🔹 DMA (Direct Memory Access)](DMA.md)**
